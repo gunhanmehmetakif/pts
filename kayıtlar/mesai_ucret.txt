@@ -1,0 +1,9 @@
+isim,mesai_ücreti
+Ayşe Yılmaz,50.0
+Mehmet Demir,75.0
+Zeynep Kaya,50.0
+Ali Çelik,75.0
+Elif Şahin,60.0
+Burak Aydın,0.0
+Selin Öztürk,50.0
+Can Arslan,75.0

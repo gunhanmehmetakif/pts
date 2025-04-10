@@ -1,0 +1,8 @@
+A3B1799D,Ayşe Yılmaz,24.02
+1C80317F,Mehmet Demir,22.12
+06671AD1,Zeynep Kaya,18.02
+BDD640FB,Ali Çelik,19.07
+46685257,Elif Şahin,02.01
+3EB13B90,Burak Aydın,03.04
+392456DE,Selin Öztürk,08.09
+23B8C1E9,Can Arslan,20.01
