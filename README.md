@@ -87,8 +87,12 @@ python main.py               # ikinci terminalde
 
 ## Sürümler / ilgili projeler
 
-- [personel-takip-sistemi](https://github.com/gunhanmehmetakif/personel-takip-sistemi): cihaz yazılımı. Bu program v1 (ilk commit) ile HTTP üzerinden konuşur (`/dosya_listesi`, `/dosya_icerik`, `/personeller`, `/upload`).
-- v2'de cihaz kendi web paneline geçti ve bu programa gerek kalmadı.
+<table>
+<tr>
+<td width="360"><a href="https://github.com/gunhanmehmetakif/personel-takip-sistemi"><img src="https://raw.githubusercontent.com/gunhanmehmetakif/personel-takip-sistemi/main/docs/vitrin/kapak.jpg" width="340" alt="personel-takip-sistemi"></a></td>
+<td><b><a href="https://github.com/gunhanmehmetakif/personel-takip-sistemi">personel-takip-sistemi</a></b><br>Cihaz yazılımı, v1'den v5'e. Bu program v1 (<a href="https://github.com/gunhanmehmetakif/personel-takip-sistemi/tree/v1">etiket v1</a>) ile HTTP üzerinden konuşur (<code>/dosya_listesi</code>, <code>/dosya_icerik</code>, <code>/personeller</code>, <code>/upload</code>). v2'de cihaz kendi web paneline geçti ve bu programa gerek kalmadı.</td>
+</tr>
+</table>
 
 ## Proje yapısı
 
