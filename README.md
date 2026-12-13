@@ -14,8 +14,6 @@ Program, duvara asılan ESP32 + RFID okuyucu + 2x16 LCD'li kart cihazıyla çal�
 
 <p align="center"><img src="docs/v1/v1-cihaz.gif" width="300" alt="v1 cihaz: kart okutma, hoş geldiniz, güle güle"></p>
 
-![v1 cihaz ekranları: Kart Okutun, Kimsin Sen, Hoş geldiniz, Doğum günün kutlu olsun](docs/v1/v1-ekranlar.jpg)
-
 Cihaz yazılımı: [personel-takip-sistemi, v1 (`pts.ino`)](https://github.com/gunhanmehmetakif/personel-takip-sistemi/blob/c0537ff828dd0e74c9de4f16db32b1535ffb8f05/pts.ino)
 
 ## Ne işe yarar
